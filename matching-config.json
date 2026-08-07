@@ -1,0 +1,13 @@
+{
+  "weights": {
+    "eligibility": 35,
+    "academic": 20,
+    "interest": 15,
+    "location": 10,
+    "achievements": 10,
+    "deadline": 5,
+    "effort": 5
+  },
+  "max_results": 5,
+  "score_range": "0-100"
+}
